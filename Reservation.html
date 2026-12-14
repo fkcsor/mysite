@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>sample Cafe -News-</title>
+        <meta name="description" content="カフェサイトサンプル">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!--ファビコン-->
+        <link rel="icon" type="image/png" href="images/favicon.png">
+
+        <!-- リセットCSS -->
+        <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+
+        <!-- Googleフォント -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+        
+        
+        <!-- オリジナルCSS -->
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <!--カレンダー-->
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/main.css" rel="stylesheet" />
+    <script src="js/calender.js"></script>
+
+    <body>
+        <div class="sub-cover cover-news"> <!--クラス名変更-->
+        <header class="page-header wrapper">
+            <h1 class="align-center">
+                <a href="index.html"><img class="logo" src="images/logo.png" alt="sampleカフェ ホーム"></a>
+            </h1>
+            <nav>
+                <ul class="main-nav font-english">
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <h2 class="page-title font-english">Reservation</h2>
+        </div>
+  
+        <main class="wrapper news-contents">
+            <article class="post">
+
+                <h3 class="heading-medium font-english">Calender</h3>
+                <div id="calendar"></div>
+                <p>木曜日（緑）＝定休日</p>
+                <h1>ご来店予約</h1>
+                <style>
+                table {
+                border: 0px solid #000;
+                border-collapse: collapse;
+                text-align: center;
+                }
+                tr:hover {
+                background: #cae4ee;
+                }
+                th, td {
+                padding: 10px;
+                border-bottom: 1px solid #333;
+                }
+                </style>
+                <form action="" method="post">
+                    <table>
+                        <tr>
+                            <th>お名前</th>
+                            <td><input type="text" name="name"></td>
+                        </tr>
+                        <tr>
+                            <th>メールアドレス</th>
+                            <td><input type="email" name="email"></td>
+                        </tr>
+                        <tr>
+                            <th>予約日</th>
+                            <td><input type="date" name="reservationDay"></td>
+                        </tr>
+                        <tr>
+                        <th>予約開始時間</th>
+                        <td>
+                        <select name="ReservationTime">
+                            <option value="1">10:00～</option>
+                            <option value="2">11:00～</option>
+                            <option value="3">12:00～</option>
+                            <option value="4">13:00～</option>
+                            <option value="5">14:00～</option>
+                            <option value="6">15:00～</option>
+                            <option value="7">16:00～</option>
+                            <option value="8">17:00～</option>
+                            <option value="9">18:00～</option>
+                            <option value="10">19:00～</option>
+                        </select>
+                        </td>
+                        </tr>
+                        <tr>
+                        <th>備考</th>
+                        <td>
+                            <textarea name="note" cols="30" rows="5"></textarea>
+                        </td>
+                        </tr>
+                    </table>
+                    <p><input type="submit" valule="送信"></p>
+                </form>
+            </article>
+            <aside class="sidebar">
+                <h3 class="heading-medium font-english">Category</h3>
+                <ul class="side-menu">
+                    <li><a href="#">お店の紹介</a></li>
+                    <li><a href="#">期間限定メニュー</a></li>
+                    <li><a href="#">イベント</a></li>
+                    <li><a href="#">お客様との会話</a></li>
+                </ul>
+                <h3 class="heading-medium font-english">Archives</h3>
+                <ul class="side-menu">
+                    <li><a href="#">2024年</a></li>
+                    <li><a href="#">2023年</a></li>
+                    <li><a href="#">2022年</a></li>
+                    <li><a href="#">2021年</a></li>
+                </ul>
+            </aside>
+        </main>
+        <footer class="page-footer">
+            <h3 class="heading-large font-english">Infomation</h3>
+            <table class="info">
+                <tr>
+                    <th>住所</th>
+                    <td>東京都xxxxxxxxxxx1-1-1</td>
+                </tr>
+                <tr>
+                    <th>電話</th>
+                    <td>00-0000-0000</td>
+                </tr>
+                <tr>
+                    <th>営業時間</th>
+                    <td>10:00～20:00</td>
+                </tr>                <tr>
+                    <th>店休日</th>
+                    <td>木曜日</td>
+                </tr>
+            </table>
+            <div class="copyright">
+                <small>&copy; 2010 sample cafe</small>
+            </div>
+        </footer>
+    </body>
+</html>
